@@ -1,0 +1,14 @@
+{
+  "editor.formatOnSave": false,
+  "editor.hover.enabled": true,
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "workbench.colorTheme": "Demo Time Dark",
+  "editor.fontSize": 12,
+  "terminal.integrated.fontSize": 12,
+  "editor.cursorBlinking": "blink",
+  "demoTime.highlightBorderColor": "transparent",
+  "demoTime.highlightBackground": "rgba(19, 142, 151, 0.2)",
+  "demoTime.highlightOpacity": 0.5,
+  "demoTime.highlightBlur": 2,
+  "demoTime.customTheme": ".demo/theme/wearedevs.css"
+}

@@ -1,0 +1,18 @@
+{
+  "editor.formatOnSave": false,
+  "editor.hover.enabled": false,
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "workbench.colorTheme": "Demo Time Dark",
+  "editor.fontSize": 20,
+  "terminal.integrated.fontSize": 25,
+  "editor.cursorBlinking": "expand",
+  "demoTime.highlightBorderColor": "transparent",
+  "demoTime.highlightBackground": "rgba(19, 142, 151, 0.2)",
+  "demoTime.highlightOpacity": 0.5,
+  "demoTime.highlightBlur": 2,
+  "demoTime.customTheme": ".demo/theme/wearedevs.css",
+  "editor.cursorStyle": "block",
+  "workbench.colorCustomizations": {
+    "editorCursor.foreground": "#F141A8"
+  }
+}
