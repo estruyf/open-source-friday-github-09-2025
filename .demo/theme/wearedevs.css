@@ -42,7 +42,8 @@ h2 {
 }
 
 b {
-  background-color: #fe2043;
+  background-color: #ffd43b;
+  color: #2d2200;
   font-weight: normal;
 
   &.good {
