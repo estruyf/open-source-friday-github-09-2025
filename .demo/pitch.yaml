@@ -195,11 +195,4 @@ demos:
         command: workbench.action.showMultipleEditorTabs
       - action: executeTerminalCommand
         command: rm app.js want-to-know-more.md app.ts
-  - title: Copilot
-    steps:
-      - action: openCopilotChat
-      - action: typeText
-        content: Write a function that returns the sum of two numbers
-  - title: open keynote
-    steps:
-      - action: openKeynote
+      - action: restoreSettings
