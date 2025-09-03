@@ -11,6 +11,10 @@
   }
 }
 
+.slide {
+  background: rgba(0, 0, 0, 0.6) !important;
+}
+
 .slide__content {
   backdrop-filter: blur(2px);
   background: rgba(0, 0, 0, 0.6);
