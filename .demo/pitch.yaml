@@ -70,7 +70,7 @@ demos:
         setting:
           key: workbench.colorCustomizations
           value:
-            editorCursor.foreground: '#F141A8'
+            editorCursor.foreground: '#ffd43b'
       - action: setSetting
         setting:
           key: editor.hover.enabled

@@ -13,6 +13,6 @@
   "demoTime.customTheme": ".demo/theme/wearedevs.css",
   "editor.cursorStyle": "block",
   "workbench.colorCustomizations": {
-    "editorCursor.foreground": "#F141A8"
+    "editorCursor.foreground": "#ffd43b"
   }
 }
