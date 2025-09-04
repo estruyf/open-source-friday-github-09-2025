@@ -129,14 +129,24 @@ demos:
     icons:
       start: vm
       end: pass-filled
-  - title: Execute VSCode commands
+  - title: Open command palette
     steps:
       - action: executeVSCodeCommand
-        command: workbench.action.toggleFullScreen
+        command: workbench.action.showCommands
+      - action: waitForTimeout
+        timeout: 2000
+      - action: typeText
+        content: toggle full screen
+      - action: pressEnter
+  - title: Execute VSCode commands
+    steps:
       - action: executeVSCodeCommand
         command: hideCustomTitleBarInFullScreen
       - action: executeVSCodeCommand
         command: workbench.action.hideEditorTabs
+      - action: executeVSCodeCommand
+        command: workbench.action.toggleStatusbarVisibility
+    id: demo-mf5jrrma-rm1p
   - title: Run terminal commands
     steps:
       - action: waitForTimeout
@@ -195,6 +205,8 @@ demos:
         command: showCustomTitleBar
       - action: executeVSCodeCommand
         command: workbench.action.showMultipleEditorTabs
+      - action: executeVSCodeCommand
+        command: workbench.action.toggleStatusbarVisibility
       - action: executeTerminalCommand
         command: rm app.js want-to-know-more.md app.ts
       - action: restoreSettings
