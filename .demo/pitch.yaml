@@ -6,6 +6,8 @@ demos:
     title: Prepare
     steps:
       - action: backupSettings
+    disabled: false
+    description: Create a backup of the settings
   - title: Demo Time
     steps:
       - action: setTheme
