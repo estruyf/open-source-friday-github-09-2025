@@ -16,6 +16,17 @@ layout: default
   }
 </style>
 
+---
+layout: quote
+---
+
+# “PowerPoint made talks repeatable. Demo Time makes technical talks repeatable.”
+
+---
+layout: quote
+---
+
+# “Let your next demo be remembered for what you said, not the mistakes you made”
 
 ---
 layout: intro
