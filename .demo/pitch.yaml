@@ -1,5 +1,5 @@
-title: WeAreDevelopers
-description: 'Show Demo Time for the #WeAreDevs Live'
+title: Open Source Friday by GitHub
+description: Show Demo Time for the Open Source Friday by GitHub
 version: 2
 demos:
   - id: demo-mf3rhq6d-kj9q
@@ -278,6 +278,13 @@ demos:
       - action: open
         path: .demo/pitch.yaml
     id: demo-mf6kdqt0-wm2j
+  - id: demo-mf7436zu-6lch
+    title: Github Copilot
+    steps:
+      - action: askCopilotChat
+      - action: typeText
+        content: Tell me a joke about GitHub Copilot.
+      - action: pressEnter
   - title: Thank you
     steps:
       - action: closeEngageTimePoll

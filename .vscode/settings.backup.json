@@ -13,5 +13,8 @@
   "demoTime.customTheme": ".demo/theme/github.css",
   "workbench.colorCustomizations": {
     "editorCursor.foreground": "#ffd43b"
-  }
+  },
+  "workbench.statusBar.visible": true,
+  "workbench.editor.showTabs": "multiple",
+  "workbench.activityBar.location": "default"
 }
