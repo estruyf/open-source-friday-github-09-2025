@@ -1,7 +1,44 @@
 ---
-theme: unnamed
+layout: default
+---
+
+# Where to find Demo Time?
+
+- https://demotime.show
+- https://github.com/estruyf/vscode-demo-time
+
+<style>
+  .slide__content__inner {
+    a {
+      color: white !important;
+      text-decoration: none !important;
+    }
+  }
+</style>
+
+
+---
 layout: intro
-image: https://cdn.prod.website-files.com/5e9996a6531fea7d1003b18e/671d126b8181dd03367e1626_Main%20Stage-optimized.webp
 ---
 
 # Thank you and enjoy using Demo Time!
+
+Elio Struyf
+
+![](.demo/assets/featured-v3-improvements.svg)
+
+<style>
+  .slide__content__inner {
+    background-image: none !important;
+
+    h1 {
+      line-height: 1.2 !important;
+    }
+    
+    p {
+      font-family: "Monaspace Neon", monospace !important;
+      text-transform: uppercase;
+      font-weight: 100;
+    }
+  }
+</style>

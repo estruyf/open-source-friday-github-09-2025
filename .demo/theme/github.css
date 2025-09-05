@@ -1,0 +1,47 @@
+/* GitHub-inspired Slide Theme */
+/* Fonts: Mona Sans (UI), Hubot Sans (mono alt), IBM Plex Sans (body) */
+@import url('https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+
+.slide {
+  background-color: #0d1117 !important;
+  color: #b1bac4;
+}
+
+.slide__content__inner {
+  background-color: #0d1117 !important;
+  background-image: url('https://file%2B.vscode-resource.vscode-cdn.net/Users/eliostruyf/Developer/demotime/demo-time-github/.demo/assets/grid-top.svg');
+  background-repeat: no-repeat !important;
+
+  h1, h2, h3 {
+    font-family: "Mona Sans", sans-serif !important;
+    color: #fff;
+    /* background: transparent !important; */
+  }
+
+  li, p {
+    font-family: "Mona Sans", sans-serif;
+    font-weight: 200;
+  }
+}
+
+.slide__layout.default  {
+  .slide__content__inner {
+    background-image: url('https://file%2B.vscode-resource.vscode-cdn.net/Users/eliostruyf/Developer/demotime/demo-time-github/.demo/assets/grid-bottom.svg');
+    background-repeat: no-repeat !important;
+    background-position: bottom;
+  }
+
+  li {
+    font-size: 1.5em !important;
+  }
+
+  p {
+    font-size: 1.25em !important;
+  }
+}
+
+.slide__layout.image {
+  .slide__content__inner {
+    background: none !important;
+  }
+}

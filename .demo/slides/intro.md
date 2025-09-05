@@ -1,45 +1,58 @@
 ---
-theme: unnamed
+theme: default
 layout: intro
-image: https://cdn.prod.website-files.com/5e9996a6531fea7d1003b18e/671d126b8181dd03367e1626_Main%20Stage-optimized.webp
 ---
 
-# Present like a pro: <b>code</b>, <b>demo</b>, and <b>slides</b> — all in VS Code, Cursor, Windsurf, ...
+# Open Source Friday with Demo Time &mdash; A VS Code extension
 
-## <b>Demo Time &mdash; Elio Struyf</b>
+Demo Time &mdash; Elio Struyf
+
+![](.demo/assets/featured-v3-new-releases.svg)
+
+<style>
+  .slide__content__inner {
+    background-image: none !important;
+
+    h1 {
+      line-height: 1.2 !important;
+    }
+    
+    p {
+      font-family: "Monaspace Neon", monospace !important;
+      text-transform: uppercase;
+      font-weight: 100;
+    }
+  }
+</style>
 
 ---
-
-# What typically <b>goes wrong</b> during sessions?
-
-- Too many distractions:
-  - Notifications
-  - Applications
-  - Hover panels
-  - Tabs
-- Context switching
-- Opening the wrong file, typos, etc.
-- Forgetting the next step
-- Etc...
-
 ---
 
-# Some things can be <b class="good">fixed with settings</b>
+# Let us make it interactive
 
-```json
-{
-  // Use a light theme
-  "workbench.colorTheme": "Demo Time Light",
-  // Font size
-  "editor.fontSize": 20,
-  "terminal.integrated.fontSize": 25,
-  // Cursor style
-  "editor.cursorStyle": "block",
-  "editor.cursorBlinking": "expand",
-  "workbench.colorCustomizations": {
-    "editorCursor.foreground": "#FF0000"
-  },
-  // Disable hover panels
-  "editor.hover.enabled": false
-}
-```
+![](.demo/assets/session-97wc0y-qr.png)
+
+https://engagetime.live/sessions/97wc0y
+
+<style>
+  .slide__content__inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    a {
+      color: white !important;
+      text-decoration: none !important;
+      font-size: 18px;
+    }
+  }
+</style>
+
+---
+layout: section
+---
+
+# On stage, even the best of us struggle
+
+
