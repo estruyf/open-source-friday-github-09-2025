@@ -57,6 +57,18 @@ demos:
         timeout: 2000
       - action: typeText
         content: toggle do not disturb
+      - action: waitForTimeout
+        timeout: 2000
+      - action: pressEnter
+      - action: executeVSCodeCommand
+        command: workbench.action.showCommands
+      - action: typeText
+        content: color theme
+      - action: pressEnter
+      - action: waitForTimeout
+        timeout: 1000
+      - action: typeText
+        content: demo time light
       - action: pressEnter
     id: demo-mf6gzoch-tqtc
   - title: Correct settings
@@ -206,6 +218,8 @@ demos:
         command: workbench.action.hideEditorTabs
       - action: executeVSCodeCommand
         command: workbench.action.toggleStatusbarVisibility
+      - action: executeVSCodeCommand
+        command: demo-time.togglePresentationView
     id: demo-mf5jrrma-rm1p
   - title: Run terminal commands
     steps:
@@ -283,6 +297,8 @@ demos:
         command: workbench.action.showMultipleEditorTabs
       - action: executeVSCodeCommand
         command: workbench.action.toggleStatusbarVisibility
+      - action: executeVSCodeCommand
+        command: demo-time.togglePresentationView
       - action: executeTerminalCommand
-        command: rm app.js want-to-know-more.md app.ts
+        command: rm app.js app.ts
       - action: restoreSettings
