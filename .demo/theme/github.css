@@ -9,7 +9,7 @@
 
 .slide__content__inner {
   background-color: #0d1117 !important;
-  background-image: url('https://file%2B.vscode-resource.vscode-cdn.net/Users/eliostruyf/Developer/demotime/demo-time-github/.demo/assets/grid-top.svg');
+  background-image: url('.demo/assets/grid-top.svg');
   background-repeat: no-repeat !important;
 
   h1, h2, h3 {
@@ -26,7 +26,7 @@
 
 .slide__layout.default  {
   .slide__content__inner {
-    background-image: url('https://file%2B.vscode-resource.vscode-cdn.net/Users/eliostruyf/Developer/demotime/demo-time-github/.demo/assets/grid-bottom.svg');
+    background-image: url('.demo/assets/grid-bottom.svg');
     background-repeat: no-repeat !important;
     background-position: bottom;
   }
